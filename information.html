@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stop the Scam — Social Engineering Awareness</title>
+  <meta name="description" content="Learn about social engineering attacks, test your skills, and get resources to protect yourself and your organization." />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+ <body class="bg-gradient-to-r from-cyan-500 to-silver-500 min-h-screen text-slate-900"> 
+    <!-- <body class=" bg-[#E9D1BE] min-h-screen text-slate-900">  -->
+  <div class="max-w-5xl mx-auto p-6">
+    <header class="flex items-center justify-between">
+      <div class="flex gap-3 items-center">
+        <div class="w-14 h-14 bg-gradient-to-tr from-blue-700 to-blue-400 rounded-xl flex items-center justify-center text-white font-bold text-xl">SE</div>
+        <div>
+          <h1 class="text-2xl font-bold">Stop the Scam</h1>
+          <p class="text-slate-600">A public awareness campaign about social engineering attacks — spot them, stop them, report them.</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#quiz" class="bg-blue-700 text-white px-4 py-2 rounded-lg font-semibold">Take Quick Quiz</a>
+      </nav>
+    </header>
+
+    <main class="grid grid-cols-1 md:grid-cols-[1fr,320px] gap-6 mt-6">
+      <section class="space-y-6">
+        <div class="bg-white p-5 rounded-xl shadow">
+          <h2 class="text-2xl font-bold mb-2">What is Social Engineering?</h2>
+          <p>Social engineering is a set of techniques attackers use to trick people into revealing confidential information or performing unsafe actions. It exploits human trust more than technical vulnerability.</p>
+        </div>
+
+        <div class="bg-white p-5 rounded-xl shadow">
+          <h2 class="text-xl font-bold mb-3">Common Attack Types</h2>
+          <div class="grid grid-cols-2 gap-3 text-sm">
+            <div class="bg-red-300 p-3 rounded"><strong>Phishing</strong><div>Deceptive emails or messages that look legit.</div></div>
+            <div class="bg-red-300 p-3 rounded"><strong>Spear Phishing</strong><div>Targeted phishing at a specific person or role.</div></div>
+            <div class="bg-red-300 p-3 rounded"><strong>Vishing</strong><div>Voice calls pretending to be support or authority.</div></div>
+            <div class="bg-red-300 p-3 rounded"><strong>Baiting</strong><div>Offering something enticing to get you to act.</div></div>
+            <div class="bg-red-300 p-3 rounded"><strong>Pretexting</strong><div>Inventing a story to obtain sensitive data.</div></div>
+            <div class="bg-red-300 p-3 rounded"><strong>Tailgating</strong><div>Physically following someone to bypass security.</div></div>
+          </div>
+        </div>
+
+        <div class="bg-white p-5 rounded-xl shadow">
+          <h2 class="text-xl font-bold mb-3">Real-world Examples</h2>
+          <ul class="list-disc pl-6 space-y-1">
+            <li><strong>Fake IT email:</strong> An email says your account will be disabled unless you click a link.</li>
+            <li><strong>CEO fraud:</strong> A message from a "boss" requests urgent fund transfer.</li>
+            <li><strong>USB bait:</strong> Unknown USB drives left in parking lots to be picked up and plugged in.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white p-5 rounded-xl shadow" id="quiz">
+          <h2 class="text-xl font-bold mb-3">Quick Interactive Quiz — (2 min)</h2>
+          <form id="quizForm" class="space-y-4">
+            <div>
+              <label class="font-semibold">1) You get an email from payroll asking to verify your bank details. What should you do?</label>
+              <div class="mt-2 space-y-1">
+                <label class="block"><input type="radio" name="q1" value="a"> Reply with details — it's urgent</label>
+                <label class="block"><input type="radio" name="q1" value="b"> Verify sender via separate channel (phone/portal)</label>
+                <label class="block"><input type="radio" name="q1" value="c"> Click the link and follow instructions</label>
+              </div>
+            </div>
+
+            <div>
+              <label class="font-semibold">2) An unknown person asks you to hold the door open behind them. Best action?</label>
+              <div class="mt-2 space-y-1">
+                <label class="block"><input type="radio" name="q2" value="a"> Let them in — could be a coworker</label>
+                <label class="block"><input type="radio" name="q2" value="b"> Ask to see ID or direct them to reception</label>
+                <label class="block"><input type="radio" name="q2" value="c"> Ignore and leave the door open</label>
+              </div>
+            </div>
+
+            <button type="button" onclick="checkQuiz()" class="bg-blue-700 text-white px-4 py-2 rounded-lg">Check</button>
+            <div id="quizResult" class="mt-3"></div>
+          </form>
+        </div>
+
+        <div class="bg-white p-5 rounded-xl shadow">
+          <h2 class="text-xl font-bold mb-3">Tips to Protect Yourself</h2>
+          <ul class="list-disc pl-6 space-y-1">
+            <li>Pause and verify: don't act on urgent-sounding requests without checking.</li>
+            <li>Use multifactor authentication for accounts.</li>
+            <li>Hover over links to inspect URLs; never enter credentials on unknown pages.</li>
+            <li>Report suspicious messages to your security team.</li>
+            <li>Don't plug unknown USB drives into devices.</li>
+          </ul>
+        </div>
+      </section>
+
+      <aside class="space-y-6">
+        <div class="bg-red-50 border border-red-200 p-4 rounded-xl">
+          <h3 class="font-bold mb-1">Report an Incident</h3>
+          <p>If you believe you've encountered an attack, contact: <strong>security@yourorg.example</strong> or call <strong>+91-12345-67890</strong></p>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl shadow">
+          <h3 class="font-bold mb-2">Share the Campaign</h3>
+          <div class="flex gap-2 flex-wrap">
+            <button onclick="share('facebook')" class="bg-blue-600 text-white px-3 py-1 rounded">Facebook</button>
+            <button onclick="share('twitter')" class="bg-blue-400 text-white px-3 py-1 rounded">X</button>
+            <button onclick="copyLink()" class="bg-gray-600 text-white px-3 py-1 rounded">Copy link</button>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-xl shadow">
+          <h3 class="font-bold mb-2">Get Training</h3>
+          <form onsubmit="event.preventDefault(); alert('Thanks — we will contact you!');">
+            <input required placeholder="Your work email" class="w-full p-2 border border-gray-300 rounded mb-2">
+            <button class="bg-blue-700 text-white px-4 py-2 rounded-lg w-full">Sign up</button>
+          </form>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="mt-6 text-sm text-slate-700 flex justify-between flex-wrap gap-2">
+      <div>© Stop the Scam • Built for awareness</div>
+      <div><a href="#" class="text-blue-700">Privacy</a> · <a href="#" class="text-blue-700">Terms</a></div>
+    </footer>
+  </div>
+
+  <script>
+    function checkQuiz(){
+      const q1 = document.querySelector('input[name=q1]:checked')?.value;
+      const q2 = document.querySelector('input[name=q2]:checked')?.value;
+      let score=0, msgs=[];
+      if(q1 === 'b'){score++; msgs.push('Q1: ✅ Good — always verify via a separate channel.');}
+      else{msgs.push('Q1: ❌ Incorrect — do not share bank details via email without verifying.');}
+      if(q2 === 'b'){score++; msgs.push('Q2: ✅ Good — ask for ID or direct to reception.');}
+      else{msgs.push('Q2: ❌ Incorrect — letting unknown people in is risky.');}
+      document.getElementById('quizResult').innerHTML = `<strong>Score: ${score}/2</strong><div>${msgs.join('<br>')}</div>`;
+    }
+    function share(which){
+      const url = location.href;
+      if(navigator.share){navigator.share({title:document.title,url}).catch(()=>{});return}
+      if(which==='twitter') window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent('Check out this anti-social-engineering campaign: '+url));
+      else if(which==='facebook') window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url));
+    }
+    function copyLink(){navigator.clipboard?.writeText(location.href).then(()=>alert('Link copied'))}
+  </script>
+</body>
+</html>
